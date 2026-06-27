@@ -26,4 +26,4 @@ Bu proje, göğüs radyografisi (X-ray) görüntülerini COVID-19, Normal, Lung 
 SqueezeNet (ImageNet ön-eğitimli) + Transfer Learning, ADAM optimizasyonu, 15 epoch, MATLAB R2023b
 
 ## Geliştirici
-Fırat Üniversitesi, Bilgisayar Mühendisliği — Veri Madenciliği Dersi Projesi
+Fırat Üniversitesi, Adli Bilişim Mühendisliği — Veri Madenciliği Dersi Projesi
